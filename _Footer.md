@@ -1,1 +1,1 @@
-# Bkash Payment Gateway
+Project maintained by [Shipu](shipuahamed01@gmail.com)
