@@ -1,8 +1,6 @@
 This package is required some configurations and **bkash will provide when on-boarding.**
 
-## For Tokenized
-
-### Create Tokenized Api Instance
+## Create Tokenized Api Instance
 ```php
 use Shipu\Bkash\Managers\Tokenized;
 use Shipu\Bkash\Enums\BkashKey;
@@ -20,7 +18,7 @@ $tokenizedConfig = [
 $tokenized = new Tokenized($tokenizedConfig);
 ```
 
-### Create Checkout Api Instance
+## Create Checkout Api Instance
 ```php
 use Shipu\Bkash\Managers\Checkout;
 use Shipu\Bkash\Enums\BkashKey;
@@ -39,7 +37,7 @@ $checkoutConfig = [
 $checkout = new Checkout($checkoutConfig);
 ```
 
-### Create Direct Payment Api Instance
+## Create Direct Payment Api Instance
 ```php
 use Shipu\Bkash\Managers\Payment;
 use Shipu\Bkash\Enums\BkashKey;
