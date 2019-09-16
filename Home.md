@@ -1,4 +1,6 @@
-# Installation
+`bkash` is a PHP client for Bkash Payment Gateway API. This package is also support in Laravel.
+
+### Installation
 
 Go to terminal and run this command
 
