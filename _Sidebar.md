@@ -1,4 +1,4 @@
-  * [Installation](https://github.com/Shipu/bkash/wiki/Installation)
+  * [Installation](https://github.com/Shipu/bkash/wiki/Home)
   * [Configuration](https://github.com/Shipu/bkash/wiki/Configuration)
   * [Tokenized Api](https://github.com/Shipu/bkash/wiki/Tokenized)
     * [Agreement](https://github.com/Shipu/bkash/wiki/TokenizedAgreement)
