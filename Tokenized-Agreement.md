@@ -1,46 +1,46 @@
+`$tokenized` initialization [here](https://github.com/Shipu/bkash/wiki/Configuration).
 
 #### Create Agreement
 ```php
 $payerReference = 'your payerReference';
 $callbackUrl = 'merchant callback url';
 
-$agreement = $tokenized->agreement()->create($payerReference, $callbackUrl);
+$tokenized->agreement()->create($payerReference, $callbackUrl);
 
 or 
 
-$agreement = $tokenized->createAgreement($payerReference, $callbackUrl);
+$tokenized->createAgreement($payerReference, $callbackUrl);
 ```
 `$callbackUrl` optional.
 
 #### Execute Agreement
 ```php
-$paymentId = 'you can get paymentId after create agreement api call';
-
-$agreement = $tokenized->agreement()->execute($paymentId);
+$tokenized->agreement()->execute($paymentId);
 
 or 
 
-$agreement = $tokenized->executeAgreement($paymentId);
+$tokenized->executeAgreement($paymentId);
 ```
+you can get `$paymentId` after create agreement api call
 
 #### Agreement Status
 ```php
-$agreementId = 'you can get agreementId after execute agreement api call';
-
-$agreement = $tokenized->agreement()->status($agreementId);
+$tokenized->agreement()->status($agreementId);
 
 or 
 
-$agreement = $tokenized->statusAgreement($agreementId);
+$tokenized->statusAgreement($agreementId);
 ```
+you can get `$agreementId` after execute agreement api call.
 
 #### Cancel Agreement
 ```php
-$agreementId = 'you can get agreementId after execute agreement api call';
-
-$agreement = $tokenized->agreement()->cancel($agreementId);
+$tokenized->agreement()->cancel($agreementId);
 
 or 
 
-$agreement = $tokenized->cancelAgreement($agreementId);
+$tokenized->cancelAgreement($agreementId);
 ```
+you can get `$agreementId` after execute agreement api call
+
+[← Tokenized](https://github.com/Shipu/bkash/wiki/Tokenized) | [Tokenized Checkout →](https://github.com/Shipu/bkash/wiki/Tokenized-Checkout)

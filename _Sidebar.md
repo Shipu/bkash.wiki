@@ -2,6 +2,7 @@
   * [Configuration](https://github.com/Shipu/bkash/wiki/Configuration)
   * [Tokenized Api](https://github.com/Shipu/bkash/wiki/Tokenized)
     * [Agreement](https://github.com/Shipu/bkash/wiki/Tokenized-Agreement)
+    * [Checkout](https://github.com/Shipu/bkash/wiki/Tokenized-Checkout)
     * [Payment](https://github.com/Shipu/bkash/wiki/Tokenized-Payment)
     * [Supporting Operations](https://github.com/Shipu/bkash/wiki/Tokenized-Supporting-Operations)
     * [Token](https://github.com/Shipu/bkash/wiki/Tokenized-Token)
