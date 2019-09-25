@@ -1,33 +1,22 @@
 `bkash` is a PHP client for Bkash Payment Gateway API. This package is also support in Laravel.
 
-### Installation
-
-Go to terminal and run this command
-
-```shell
-composer require shipu/bkash
-```
-
-Wait for few minutes. Composer will automatically install this package for your project.
-
-### For Laravel
-
-Below **Laravel 5.5** open `config/app` and add this line in `providers` section
-
-```php
-Shipu\Bkash\BkashServiceProvider::class,
-```
-
-For Facade support you have add this line in `aliases` section.
-
-```php
-'Tokenized'   =>  Shipu\Bkash\Facades\Tokenized::class,
-'Checkout'   =>  Shipu\Bkash\Facades\Checkout::class,
-'Payment'   =>  Shipu\Bkash\Facades\Payment::class,
-```
-
-Then run this command
-
-```shell
-php artisan vendor:publish --provider="Shipu\Bkash\BkashServiceProvider"
-```
+  * [Installation](https://github.com/Shipu/bkash/wiki/Home)
+  * [Configuration](https://github.com/Shipu/bkash/wiki/Configuration)
+  * [Tokenized Api](https://github.com/Shipu/bkash/wiki/Tokenized)
+    * [Agreement](https://github.com/Shipu/bkash/wiki/Tokenized-Agreement)
+    * [Payment](https://github.com/Shipu/bkash/wiki/Tokenized-Payment)
+    * [Supporting Operations](https://github.com/Shipu/bkash/wiki/Tokenized-Supporting-Operations)
+    * [Token](https://github.com/Shipu/bkash/wiki/Tokenized-Token)
+  * [Checkout Api](https://github.com/Shipu/bkash/wiki/Checkout)
+      * [Payment](https://github.com/Shipu/bkash/wiki/Checkout-Payment)
+      * [Payout](https://github.com/Shipu/bkash/wiki/Checkout-Payout)
+      * [Supporting Operations](https://github.com/Shipu/bkash/wiki/Checkout-Supporting-Operations)
+      * [Token](https://github.com/Shipu/bkash/wiki/Checkout-Token)
+  * [Payments Api](https://github.com/Shipu/bkash/wiki/Payment)
+      * [Mandate](https://github.com/Shipu/bkash/wiki/Payment-Mandate)
+      * [Checkout Payment](https://github.com/Shipu/bkash/wiki/Payment-Checkout)
+      * [Direct Payment](https://github.com/Shipu/bkash/wiki/Direct-Payment)
+      * [Payout](https://github.com/Shipu/bkash/wiki/Payment-Payout)
+      * [Supporting Operations](https://github.com/Shipu/bkash/wiki/Payment-Supporting-Operations)
+      * [Token](https://github.com/Shipu/bkash/wiki/Payment-Token)  
+  * [About](https://github.com/Shipu/bkash/wiki/About)
