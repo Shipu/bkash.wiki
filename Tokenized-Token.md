@@ -1,6 +1,6 @@
 **bkash will provide all information when a merchant on-boarding.**
 
-#### Grant Token
+### Grant Token
 
 ```php
 $tokenApi = new TokenizedBaseApi($tokenizedConfig);
@@ -17,7 +17,7 @@ $tokenized->getToken(); // return only id_token
 ```
 `$tokenized` initialization [here](https://github.com/Shipu/bkash/wiki/Configuration).
 
-#### Refresh Token
+### Refresh Token
 
 ```php
 $tokenApi = new TokenizedBaseApi($tokenizedConfig);

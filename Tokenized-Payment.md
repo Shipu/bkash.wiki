@@ -1,6 +1,6 @@
 `$tokenized` initialization [here](https://github.com/Shipu/bkash/wiki/Configuration).
 
-#### Create Payment
+### Create Payment
 ```php
 $tokenized->payment()->create( $agreementId, $amount, $merchantInvoiceNumber, $callbackUrl, $intent, $currency);
 
@@ -10,7 +10,7 @@ $tokenized->createPayment($agreementId, $amount, $merchantInvoiceNumber, $callba
 ```
 you can get `$agreementId` after execute agreement api call. `$callbackUrl`, `$intent` and `$currency` optional.
 
-#### Execute Payment
+### Execute Payment
 ```php
 $tokenized->payment()->execute($paymentId);
 
@@ -20,7 +20,7 @@ $tokenized->executePayment($paymentId);
 ```
 you can get `$paymentId` after [create payment api](https://github.com/Shipu/bkash/wiki/Tokenized-Payment#create-payment) call
 
-#### Payment Status
+### Payment Status
 ```php
 $tokenized->payment()->status($paymentId);
 

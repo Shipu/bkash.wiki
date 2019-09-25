@@ -1,6 +1,6 @@
 `$tokenized` initialization [here](https://github.com/Shipu/bkash/wiki/Configuration).
 
-#### Checkout Create (/tokenized/checkout/create)
+### Checkout Create (/tokenized/checkout/create)
 ```php
 $tokenized->checkout()->create( $mode, $callbackUrl, $payerReference, $agreementId, $amount, $merchantInvoiceNumber, $currency, $intent)
 
@@ -10,7 +10,7 @@ $tokenized->create( $mode, $callbackUrl, $payerReference, $agreementId, $amount,
 ```
 Only `$mode` required.
 
-#### Checkout Execute (/tokenized/checkout/execute)
+### Checkout Execute (/tokenized/checkout/execute)
 ```php
 $tokenized->checkout()->execute( $paymentId )
 
