@@ -8,7 +8,7 @@ or
 
 $tokenized->createPayment($agreementId, $amount, $merchantInvoiceNumber, $callbackUrl, $intent, $currency);
 ```
-you can get `$agreementId` after execute agreement api call. `$callbackUrl`, `$intent` and `$currency` optional.
+you can get `$agreementId` after [execute agreement api](https://github.com/Shipu/bkash/wiki/Tokenized-Agreement#execute-agreement) call. `$callbackUrl`, `$intent` and `$currency` optional.
 
 ### Execute Payment
 ```php

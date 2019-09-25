@@ -1,1 +1,1 @@
-Project maintained by [Shipu](shipuahamed01@gmail.com)
+This repo maintained by [Shipu](mailto:shipuahamed01@gmail.com)
