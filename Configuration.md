@@ -125,3 +125,5 @@ BkashSubDomainType::CHECKOUT  <= 'checkout';
 BkashSubDomainType::TOKENIZED <= 'tokenized';
 BkashSubDomainType::PAYMENT   <= 'direct';
 ```
+
+[← Installation](https://github.com/Shipu/bkash/wiki/Installation) | [Tokenized Api →](https://github.com/Shipu/bkash/wiki/Tokenized)
