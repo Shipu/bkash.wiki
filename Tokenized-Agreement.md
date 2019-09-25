@@ -21,7 +21,7 @@ or
 
 $tokenized->executeAgreement($paymentId);
 ```
-you can get `$paymentId` after create agreement api call
+you can get `$paymentId` after [create agreement api](https://github.com/Shipu/bkash/wiki/Tokenized-Agreement#create-agreement) call
 
 #### Agreement Status
 ```php
@@ -31,7 +31,7 @@ or
 
 $tokenized->statusAgreement($agreementId);
 ```
-you can get `$agreementId` after execute agreement api call.
+you can get `$agreementId` after [execute agreement api](https://github.com/Shipu/bkash/wiki/Tokenized-Agreement#execute-agreement) call.
 
 #### Cancel Agreement
 ```php
@@ -41,6 +41,8 @@ or
 
 $tokenized->cancelAgreement($agreementId);
 ```
-you can get `$agreementId` after execute agreement api call
+you can get `$agreementId` after [execute agreement api](https://github.com/Shipu/bkash/wiki/Tokenized-Agreement#execute-agreement) call
+
+
 
 [← Tokenized](https://github.com/Shipu/bkash/wiki/Tokenized) | [Tokenized Checkout →](https://github.com/Shipu/bkash/wiki/Tokenized-Checkout)

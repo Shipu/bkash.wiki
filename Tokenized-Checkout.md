@@ -18,6 +18,8 @@ or
 
 $tokenized->execute( $paymentId )
 ```
-you can get `$paymentId` after checkout create api call.
+you can get `$paymentId` after [checkout create api](https://github.com/Shipu/bkash/wiki/Tokenized-Checkout#checkout-create-tokenizedcheckoutcreate) call.
+
+
 
 [← Tokenized Agreement](https://github.com/Shipu/bkash/wiki/Tokenized-Agreement) | [Tokenized Payment →](https://github.com/Shipu/bkash/wiki/Tokenized-Payment)
