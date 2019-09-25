@@ -1,6 +1,6 @@
 `$tokenized` initialization [here](https://github.com/Shipu/bkash/wiki/Configuration).
 
-#### Create Agreement
+### Create Agreement
 ```php
 $payerReference = 'your payerReference';
 $callbackUrl = 'merchant callback url';
@@ -13,7 +13,7 @@ $tokenized->createAgreement($payerReference, $callbackUrl);
 ```
 `$callbackUrl` optional.
 
-#### Execute Agreement
+### Execute Agreement
 ```php
 $tokenized->agreement()->execute($paymentId);
 
@@ -23,7 +23,7 @@ $tokenized->executeAgreement($paymentId);
 ```
 you can get `$paymentId` after [create agreement api](https://github.com/Shipu/bkash/wiki/Tokenized-Agreement#create-agreement) call
 
-#### Agreement Status
+### Agreement Status
 ```php
 $tokenized->agreement()->status($agreementId);
 
@@ -33,7 +33,7 @@ $tokenized->statusAgreement($agreementId);
 ```
 you can get `$agreementId` after [execute agreement api](https://github.com/Shipu/bkash/wiki/Tokenized-Agreement#execute-agreement) call.
 
-#### Cancel Agreement
+### Cancel Agreement
 ```php
 $tokenized->agreement()->cancel($agreementId);
 
