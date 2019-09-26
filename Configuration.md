@@ -98,22 +98,22 @@ $payment = new Payment($config[BkashSubDomainType::PAYMENT]);
 ```
 
 #### Enum Mapping
-Only for general knowledge.
+For general knowledge.
 
 **Bkash key**
 ```php
 use Shipu\Bkash\Enums\BkashKey;
 
-BkashKey::TOKEN             <= "token";
-BkashKey::SANDBOX           <= "sandbox";
-BkashKey::VERSION           <= "version";
-BkashKey::APP_KEY           <= "app_key";
-BkashKey::APP_SECRET        <= "app_secret";
-BkashKey::USER_NAME         <= "username";
-BkashKey::PASSWORD          <= "password";
-BkashKey::CALL_BACK_URL     <= "callbackURL";
-BkashKey::SANDBOX_SCRIPT    <= "sandbox_script";
-BkashKey::PRODUCTION_SCRIPT <= "production_script";
+BkashKey::TOKEN             <=> "token";
+BkashKey::SANDBOX           <=> "sandbox";
+BkashKey::VERSION           <=> "version";
+BkashKey::APP_KEY           <=> "app_key";
+BkashKey::APP_SECRET        <=> "app_secret";
+BkashKey::USER_NAME         <=> "username";
+BkashKey::PASSWORD          <=> "password";
+BkashKey::CALL_BACK_URL     <=> "callbackURL";
+BkashKey::SANDBOX_SCRIPT    <=> "sandbox_script";
+BkashKey::PRODUCTION_SCRIPT <=> "production_script";
 ```
 
 **Bkash Domain**
@@ -121,9 +121,9 @@ BkashKey::PRODUCTION_SCRIPT <= "production_script";
 ```php
 use Shipu\Bkash\Enums\BkashSubDomainType;
 
-BkashSubDomainType::CHECKOUT  <= 'checkout';
-BkashSubDomainType::TOKENIZED <= 'tokenized';
-BkashSubDomainType::PAYMENT   <= 'direct';
+BkashSubDomainType::CHECKOUT  <=> 'checkout';
+BkashSubDomainType::TOKENIZED <=> 'tokenized';
+BkashSubDomainType::PAYMENT   <=> 'direct';
 ```
 
 [← Installation](https://github.com/Shipu/bkash/wiki/Installation) | [Tokenized Api →](https://github.com/Shipu/bkash/wiki/Tokenized)
