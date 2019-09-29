@@ -1,4 +1,6 @@
-`$checkout` initialization [here](https://github.com/Shipu/bkash/wiki/Configuration).
+`$checkout` initialization [here](https://github.com/Shipu/bkash/wiki/Configuration#create-checkout-api-instance).
+
+In laravel use `Shipu\Bkash\Facades\Checkout` instead of `$checkout` if you want.
 
 ### Create Payment (Sale or Authorize)
 ```php
@@ -52,3 +54,5 @@ or
 $checkout->voidPayment($paymentId);
 ```
 you can get `$paymentId` after [execute payment](https://github.com/Shipu/bkash/wiki/Checkout-Payment#execute-payment) call.
+
+[← Checkout Api](https://github.com/Shipu/bkash/wiki/Checkout) | [Checkout Payout →](https://github.com/Shipu/bkash/wiki/Checkout-Payout)

@@ -1,4 +1,6 @@
-`$tokenized` initialization [here](https://github.com/Shipu/bkash/wiki/Configuration).
+`$tokenized` initialization [here](https://github.com/Shipu/bkash/wiki/Configuration#create-tokenized-api-instance).
+
+In laravel use `Shipu\Bkash\Facades\Tokenized` instead of `$tokenized` if you want.
 
 ### Create Agreement
 ```php
@@ -10,6 +12,14 @@ $tokenized->agreement()->create($payerReference, $callbackUrl);
 or 
 
 $tokenized->createAgreement($payerReference, $callbackUrl);
+
+in laravel
+
+Shipu\Bkash\Facades\Tokenized::agreement()->create($payerReference);
+
+or 
+
+Shipu\Bkash\Facades\Tokenized::createAgreement($payerReference);
 ```
 `$callbackUrl` optional.
 
@@ -30,6 +40,7 @@ $tokenized->agreement()->status($agreementId);
 or 
 
 $tokenized->statusAgreement($agreementId);
+
 ```
 you can get `$agreementId` after [execute agreement api](https://github.com/Shipu/bkash/wiki/Tokenized-Agreement#execute-agreement) call.
 

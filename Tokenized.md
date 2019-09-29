@@ -1,6 +1,6 @@
 # Tokenized
 
-Here is full tokenized workflow Example. 
+[Here](https://github.com/Shipu/bkash-example) is full tokenized workflow Example. 
 
 * [Agreement](https://github.com/Shipu/bkash/wiki/Tokenized-Agreement)
 * [Payment](https://github.com/Shipu/bkash/wiki/Tokenized-Payment)

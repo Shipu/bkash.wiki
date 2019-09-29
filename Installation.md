@@ -28,4 +28,6 @@ Then run this command
 php artisan vendor:publish --provider="Shipu\Bkash\BkashServiceProvider"
 ```
 
+After vendor publish update your `.env` . ENV keys [example](https://github.com/Shipu/bkash-example/blob/master/.env.example).
+
 [← Home](https://github.com/Shipu/bkash/wiki/Home) | [Configuration →](https://github.com/Shipu/bkash/wiki/Configuration)

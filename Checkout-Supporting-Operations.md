@@ -1,4 +1,6 @@
-`$checkout` initialization [here](https://github.com/Shipu/bkash/wiki/Configuration).
+`$checkout` initialization [here](https://github.com/Shipu/bkash/wiki/Configuration#create-checkout-api-instance).
+
+In laravel use `Shipu\Bkash\Facades\Checkout` instead of `$checkout` if you want.
 
 ### Query Organization Balance
 ```php
@@ -29,3 +31,6 @@ or
 $checkout->searchTransaction( $trxId );
 ```
 you can get `$trxId` after [checkout execute payment api](https://github.com/Shipu/bkash/wiki/Checkout-Payment#execute-payment) call.
+
+
+[← Checkout Payout](https://github.com/Shipu/bkash/wiki/Checkout-Payout) | [Checkout Token →](https://github.com/Shipu/bkash/wiki/Checkout-Token)

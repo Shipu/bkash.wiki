@@ -1,4 +1,6 @@
-`$tokenized` initialization [here](https://github.com/Shipu/bkash/wiki/Configuration).
+`$tokenized` initialization [here](https://github.com/Shipu/bkash/wiki/Configuration#create-tokenized-api-instance).
+
+In laravel use `Shipu\Bkash\Facades\Tokenized` instead of `$tokenized` if you want.
 
 ### Checkout Create (/tokenized/checkout/create)
 ```php

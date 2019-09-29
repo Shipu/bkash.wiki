@@ -1,6 +1,6 @@
 # Checkout
 
-Here is full checkout workflow Example. 
+[Here](https://github.com/Shipu/bkash-example) is full checkout workflow Example. 
 
 * [Payment](https://github.com/Shipu/bkash/wiki/Checkout-Payment)
 * [Payout](https://github.com/Shipu/bkash/wiki/Checkout-Payout)

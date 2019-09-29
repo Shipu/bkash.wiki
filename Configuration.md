@@ -1,4 +1,4 @@
-This package is required some configurations and **bkash will provide when on-boarding.**
+This package is required some configurations and **bkash will provide when merchant on-boarding.**
 
 ## Create Tokenized Api Instance
 ```php
@@ -54,7 +54,7 @@ $paymentConfig = [
 $payment = new Payment($paymentConfig);
 ```
 
-**Try with other way:**
+## Try with other way
 ```php
 use Shipu\Bkash\Enums\BkashKey;
 use Shipu\Bkash\Enums\BkashSubDomainType;
@@ -96,6 +96,39 @@ $tokenized = new Tokenized($config[BkashSubDomainType::TOKENIZED]);
 $checkout = new Checkout($config[BkashSubDomainType::CHECKOUT]);
 $payment = new Payment($config[BkashSubDomainType::PAYMENT]);
 ```
+
+## Save Or Modify Token
+```php
+use Shipu\Bkash\Managers\Tokenized;
+use Shipu\Bkash\Apis\Tokenized\TokenizedBaseApi;
+use Shipu\Bkash\Enums\BkashKey;
+
+$tokenizedConfig = [
+    BkashKey::SANDBOX       => true,
+    BkashKey::VERSION       => "v1.2.0-beta",
+    BkashKey::APP_KEY       => "your app key",
+    BkashKey::APP_SECRET    => "your app secret",
+    BkashKey::USER_NAME     => "you user name",
+    BkashKey::PASSWORD      => "your password",
+    BkashKey::CALL_BACK_URL => "your call back url where you can write your logic",
+    BkashKey::TOKEN         => function ( $config ) {
+        $tokenApi = new TokenizedBaseApi($config);
+        $grandToken = $tokenApi->grantToken();
+        
+        $token = $grandToken()->id_token;
+        
+        // you can save or modify token.
+
+        return $token; // return token.
+    }
+];
+
+$tokenized = new Tokenized($tokenizedConfig);
+```
+
+Checkout and Payment token configuration same as Tokenized api.
+
+If you set `BkashKey::TOKEN` is `null` then all api needs to call grant token api.
 
 #### Enum Mapping
 For general knowledge.

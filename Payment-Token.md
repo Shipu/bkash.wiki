@@ -17,7 +17,9 @@ or
 
 $payment->getToken(); // return only id_token
 ```
-`$payment` initialization [here](https://github.com/Shipu/bkash/wiki/Configuration).
+`$payment` initialization [here](https://github.com/Shipu/bkash/wiki/Configuration#create-direct-payment-api-instance).
+
+In laravel use `Shipu\Bkash\Facades\Payment` instead of `$payment` if you want.
 
 ### Refresh Token
 

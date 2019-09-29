@@ -1,4 +1,6 @@
-`$payment` initialization [here](https://github.com/Shipu/bkash/wiki/Configuration).
+`$payment` initialization [here](https://github.com/Shipu/bkash/wiki/Configuration#create-direct-payment-api-instance).
+
+In laravel use `Shipu\Bkash\Facades\Payment` instead of `$payment` if you want.
 
 ### Create Mandate
 ```php
@@ -39,3 +41,5 @@ or
 $payment->cancelMandate( $mandateId );
 ```
 you can get `$mandateId` after [execute mandate](https://github.com/Shipu/bkash/wiki/Payment-Mandate#execute-mandate) call.
+
+[← Payment Api](https://github.com/Shipu/bkash/wiki/Payment) | [Checkout Payout →](https://github.com/Shipu/bkash/wiki/Checkout-Payout)
