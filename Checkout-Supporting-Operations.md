@@ -1,3 +1,5 @@
+`$checkout` initialization [here](https://github.com/Shipu/bkash/wiki/Configuration).
+
 ### Query Organization Balance
 ```php
 $checkout->support()->queryOrganizationBalance();

@@ -1,7 +1,5 @@
 # Payment
 
-Here is full payment workflow Example. 
-
 * [Mandate](https://github.com/Shipu/bkash/wiki/Payment-Mandate)
 * [Checkout Payment](https://github.com/Shipu/bkash/wiki/Payment-Checkout)
 * [Direct Payment](https://github.com/Shipu/bkash/wiki/Direct-Payment)

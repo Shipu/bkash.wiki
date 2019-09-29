@@ -1,3 +1,5 @@
+`$checkout` initialization [here](https://github.com/Shipu/bkash/wiki/Configuration).
+
 ### B2C Payment
 ```php
 $checkout->payment()->b2cPayment( $amount, $merchantInvoiceNumber, $receiverMSISDN, $currency );
