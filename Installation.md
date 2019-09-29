@@ -27,3 +27,5 @@ Then run this command
 ```shell
 php artisan vendor:publish --provider="Shipu\Bkash\BkashServiceProvider"
 ```
+
+[← Home](https://github.com/Shipu/bkash/wiki/Home) | [Configuration →](https://github.com/Shipu/bkash/wiki/Configuration)
