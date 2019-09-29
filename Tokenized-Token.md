@@ -3,6 +3,8 @@
 ### Grant Token
 
 ```php
+use Shipu\Bkash\Apis\Tokenized\TokenizedBaseApi;
+
 $tokenApi = new TokenizedBaseApi($tokenizedConfig);
 $grandToken = $tokenApi->grantToken();
 
@@ -20,12 +22,14 @@ $tokenized->getToken(); // return only id_token
 ### Refresh Token
 
 ```php
-$tokenApi = new TokenizedBaseApi($tokenizedConfig);
-$grandToken = $tokenApi->refreshToken( $refreshToken );
+use Shipu\Bkash\Apis\Tokenized\TokenizedBaseApi;
 
-$grandToken()->id_token; // return only id_token
-$grandToken()->refresh_token; // return only refresh_token
-$grandToken()->statusMessage; // return only statusMessage
+$tokenApi = new TokenizedBaseApi($tokenizedConfig);
+$refreshToken = $tokenApi->refreshToken( $refreshToken );
+
+$refreshToken()->id_token; // return only id_token
+$refreshToken()->refresh_token; // return only refresh_token
+$refreshToken()->statusMessage; // return only statusMessage
 ```
 you can get `$refreshToken` after tokenized grant token call.
 
