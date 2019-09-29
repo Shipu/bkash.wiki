@@ -1,6 +1,6 @@
 `shipu/bkash` is a PHP client for Bkash Payment Gateway API. This package is also support in Laravel.
 
-Official [bKash Documentation](https://developer.bka.sh/reference).
+Official [bKash Api Documentation](https://developer.bka.sh/reference).
 
   * [Installation](https://github.com/Shipu/bkash/wiki/Installation)
   * [Configuration](https://github.com/Shipu/bkash/wiki/Configuration)

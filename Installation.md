@@ -30,4 +30,6 @@ php artisan vendor:publish --provider="Shipu\Bkash\BkashServiceProvider"
 
 After vendor publish update your `.env` . ENV keys [example](https://github.com/Shipu/bkash-example/blob/master/.env.example).
 
+Don't worry dear it's also supported in laravel 6.
+
 [← Home](https://github.com/Shipu/bkash/wiki/Home) | [Configuration →](https://github.com/Shipu/bkash/wiki/Configuration)
