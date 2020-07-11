@@ -28,6 +28,14 @@ Then run this command
 php artisan vendor:publish --provider="Shipu\Bkash\BkashServiceProvider"
 ```
 
+### For PHP
+
+Go to terminal and run this command. 
+
+```shell
+composer require vlucas/phpdotenv
+```
+
 After vendor publish update your `.env` . ENV keys [example](https://github.com/Shipu/bkash-example/blob/master/.env.example).
 
 Don't worry dear it's also supported in laravel 6.
