@@ -43,5 +43,16 @@ $checkout->refundTransaction( $amount, $paymentID, $trxID, $reason, $sku );
 ```
 you can get `$paymentID` and `$trxId` after [checkout execute payment api](https://github.com/Shipu/bkash/wiki/Checkout-Payment#execute-payment) call.
 
+### Refund Status
+
+```php
+$checkout->support()->refundStatus( $paymentID, $trxID );
+
+or 
+
+$checkout->refundStatus( $paymentID, $trxID );
+```
+you can get `$paymentID` and `$trxId` after [checkout execute payment api](https://github.com/Shipu/bkash/wiki/Checkout-Payment#execute-payment) call.
+
 
 [← Checkout Payout](https://github.com/Shipu/bkash/wiki/Checkout-Payout) | [Checkout Token →](https://github.com/Shipu/bkash/wiki/Checkout-Token)
